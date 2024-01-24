@@ -38,3 +38,4 @@ Enable SSH (in this screenshot it is already enabled so it says disable)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/bbb70b10-1cfe-4aa4-a96c-8b377bcb1897)
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/63d7dddb-4df5-4550-9a61-5a7a5f3ea0ea)
