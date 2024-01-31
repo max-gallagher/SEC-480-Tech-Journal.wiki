@@ -1,5 +1,9 @@
 # Milestone 1
 
+### Demonstration Video
+
+https://drive.google.com/file/d/1bvkF1XwCBUbe6JoQJXWNTYbm0upDurgn/view?usp=sharing
+
 ## Setting up ESXi
 
 - Access your server by navigating to its ip in your browser and login using the credentials that have been sent by Ryan
