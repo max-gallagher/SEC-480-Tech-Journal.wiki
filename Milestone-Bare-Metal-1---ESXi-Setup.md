@@ -2,13 +2,17 @@
 
 ## Setting up ESXi
 
-Access your supermicro server using its IP for a gui
+- Access your server by navigating to its ip in your browser and login using the credentials that have been sent by Ryan
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/bc4253ce-d0da-41c1-8dcc-19a7505b32c2)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/2344391d-fa2b-4175-8143-81cca68a8cbe)
 
+- Power on the machine
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3ef28be4-1315-4d26-9149-1ae5c1e5c948)
+
+- Remote control through iKVM/HTML5
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/71593483-5625-4de0-8ec7-6b8aad7a083c)
 
