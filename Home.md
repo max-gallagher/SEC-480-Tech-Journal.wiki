@@ -4,6 +4,6 @@
 ## Labs:
 [[Milestone Bare Metal 1 - ESXi Setup]]
 
-
+[[ Milestone 2 AD ]]
 
 ## Projects:
