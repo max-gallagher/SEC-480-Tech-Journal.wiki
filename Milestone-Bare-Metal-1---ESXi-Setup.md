@@ -18,6 +18,7 @@
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/ac66eba3-c126-4af3-a1b3-b33e72d822ff)
 
+
 Ensure that all network settings are properly set
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/7d481487-dc21-4e9e-affa-dbbec0678565)
@@ -29,6 +30,7 @@ Ensure that all network settings are properly set
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/a870116c-e2e1-4ce3-85e6-7bff02ee30ec)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/0d16b3a2-28bf-4be7-ba41-2d5ff3eb0244)
+
 
 Enable SSH (in this screenshot it is already enabled so it says disable)
 
