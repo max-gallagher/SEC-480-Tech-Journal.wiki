@@ -2,6 +2,8 @@
 
 ## Setting up ESXi
 
+Access your supermicro server using its IP for a gui
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/bc4253ce-d0da-41c1-8dcc-19a7505b32c2)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/2344391d-fa2b-4175-8143-81cca68a8cbe)
