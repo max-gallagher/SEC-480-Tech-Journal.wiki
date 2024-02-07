@@ -18,17 +18,31 @@ Install-WindowsFeature DNS
 
 Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ZoneFile "10.0.17.4.in-addr.arpa.dns"
 
-### A Records
+### DNS Records
 
-Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "max.local" -IPv4Address "10.0.17.3"
-Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "max.local" -IPv4Address "10.0.17.2"
-Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "max.local" -IPv4Address "10.0.17.100"
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”
 
-### PTR Records
+Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "max.local" -AllowUpdateAny -IPv4Address "10.0.17.3" 
 
-Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.max.local"
-Add-DnsServerResourceRecordPtr -Name "480-fw" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "480-fw.max.local"
-Add-DnsServerResourceRecordPtr -Name "xubuntu-wan" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "xubuntu-wan.max.local"
+Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "max.local"
+
+Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "max.local" -AllowUpdateAny -IPv4Address "10.0.17.2" 
+
+Add-DnsServerResourceRecordPtr -Name "480-fw" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "max.local"
+
+Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "max.local" -AllowUpdateAny -IPv4Address "10.0.17.100" 
+
+Add-DnsServerResourceRecordPtr -Name "xubuntu-wan" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "max.local"
+
+Add-DnsServerResourceRecordPtr -Name "dc1" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "max.local"
+
+Get-DnsServerResourceRecord -ZoneName max.local -RRType A | Format-Table
+
+Get-DnsServerResourceRecord -ZoneName 17.0.10.in-addr.arpa -RRType PTR | Format-Table
+
+Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
+Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "max.local"
+
 
 ## Remote Desktop Setup
 
@@ -42,8 +56,8 @@ Install-WindowsFeature DHCP -IncludeManagementTools
 
 netsh dhcp add securitygroups
 
-Add-DhcpServerv4Scope -Name "max.local" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Add-DHCPServerv4Scope -Name “Scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
 
-Add-DhcpServerInDC -DnsName "max.local" -IpAddress 10.0.17.4
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain max.local -DnsServer 10.0.17.4 -Router 10.0.17.2
 
-Set-DhcpServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain "max.local" -DnsServer 10.0.17.4 -Router 10.0.17.2
+Add-DhcpServerInDC -DnsName max.local -IPAddress 10.0.17.4
