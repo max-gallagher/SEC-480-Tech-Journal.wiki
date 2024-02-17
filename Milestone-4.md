@@ -100,6 +100,8 @@ Green Mountain Ubuntu Tutorial: https://greenmountaincyber.com/docs/topics/vmwar
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73ef9b2f-3c78-40e3-b0f6-88120dc5b361)
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/1e513b46-ab40-4630-a7bc-f2e94613c2ba)
+
 
 
 
