@@ -1,4 +1,6 @@
-4.2
+## 4.2
+
+### Code to install Powercli and Ansible
 
 ```
 sudo apt install sshpass python3-paramiko git
@@ -13,32 +15,54 @@ cat >> ~/.ansible.cfg << EOF
 host_key_checking = false
 EOF
 ```
-
+```
 sudo snap install powershell --classic
 pwsh
 Write-Host $PSVersionTable
-
+```
+* Access powershell/powercli by running `pwsh`
+ 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/a16213fe-671e-4c6a-a83a-47a5d945d3c7)
+
+* to make things easier I made a vcenter variable and used it alongside the `Connect-VIServer` command to connect to max.local's vcenter
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/249af79b-ef13-48f9-b1a0-f28d267aa60f)
 
+* List vms with Get-VM
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/84e0ccb0-4369-4b93-961c-a14b538c527a)
+
+* Creating a snapshot variable
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/aae78699-68dd-4218-9b5a-ed3c8add3094)
 
+* Creating a datastore Variable
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/1306730b-5b43-4a37-92be-a39cbaffa4cc)
 
+* Creating a linkedClone to the vm being set
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/c7dc90b7-caa1-44d3-9b9c-532d4c9aaaa4)
+
+* Using the linked clone + all other previously set variables we create a linked VM which is used to create the New VM
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73190941-199c-4b0f-a6e8-e79f6da73aa4)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/ed9a30f3-61af-44e5-8f65-a81b653a0a80)
 
+* Showing that the new VM is there but so is the linked clone
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/f0afdfce-57d6-48d6-b2c4-ac565e6c833a)
+
+* Deleting the linked clone
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/183d70a0-037d-4be8-857d-143d79a7e846)
 
+* Running my new script to create a xubuntu base VM
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3ce37ee5-d3b7-40d9-a52e-29b940640397)
+
+* This is the script I made to create the clones, this can be found in the code section of this github
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d5d67e62-4c41-4fc2-ba27-046547e403df)
 
