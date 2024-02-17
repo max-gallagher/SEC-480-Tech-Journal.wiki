@@ -66,13 +66,21 @@ Write-Host $PSVersionTable
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d5d67e62-4c41-4fc2-ba27-046547e403df)
 
-4.3
+## 4.3
 
 Ubuntu ISO: https://mu.releases.ubuntu.com/22.04.1/
 
 Green Mountain Ubuntu Tutorial: https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 
+* First I create a BASEVM and PROD folder in vcenter for organizational purposes, base is for all vm bases while prod is for vms being used 
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/103641c2-e186-4ece-8904-059b9014712a)
+
+* Using the Green Mountain Ubuntu Tutorial above I created a new Ubuntu 22.04 VM with 2 cp cores, 2 gbs of ram, and 20gbs of storage
+
+### Ubuntu VM Config
+
+* Leave everything as default except for root login and install SSH Server, every step is shown below in screenshots for clarity if any confusion arises
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/c0e67bea-190f-409d-95a5-28e6be0cafbb)
 
