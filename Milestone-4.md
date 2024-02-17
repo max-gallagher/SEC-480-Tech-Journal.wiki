@@ -38,6 +38,38 @@ Write-Host $PSVersionTable
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/183d70a0-037d-4be8-857d-143d79a7e846)
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3ce37ee5-d3b7-40d9-a52e-29b940640397)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d5d67e62-4c41-4fc2-ba27-046547e403df)
+
+4.3
+
+Ubuntu ISO: https://mu.releases.ubuntu.com/22.04.1/
+
+Green Mountain Ubuntu Tutorial: https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/103641c2-e186-4ece-8904-059b9014712a)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/c0e67bea-190f-409d-95a5-28e6be0cafbb)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/8dfbd819-0890-43c1-9e79-3a1d54c19725)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3c7a208b-c1b8-4d86-b3e8-7eec90ed505a)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/c6210ffd-9a19-4ec0-a77f-43171fd7ac2e)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/4d120191-91c3-4ca8-bcc1-0842838417f0)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/68ea1013-6ba9-4315-b312-e2acc4cc1d0d)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/412000b5-6fc8-4c18-905b-081baff9980c)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/063e272c-59e7-435f-b870-1f8f714646a4)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73ef9b2f-3c78-40e3-b0f6-88120dc5b361)
+
+
+
 
 
 
