@@ -78,6 +78,8 @@ Green Mountain Ubuntu Tutorial: https://greenmountaincyber.com/docs/topics/vmwar
 
 * Using the Green Mountain Ubuntu Tutorial above I created a new Ubuntu 22.04 VM with 2 cp cores, 2 gbs of ram, and 20gbs of storage
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3d75c5d3-7251-415a-964a-73efaf2710e8)
+
 ### Ubuntu VM Config
 
 * Leave everything as default except for root login and install SSH Server, every step is shown below in screenshots for clarity if any confusion arises
