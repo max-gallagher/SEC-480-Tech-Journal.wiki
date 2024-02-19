@@ -49,6 +49,21 @@ Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CACommonName max.lo
 
 * Click add and then fill it out as shown below adding your certificate in the certificates section
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/e5189a9c-c643-42e8-b686-142f9b4f4502)
+
+* Lastly go to the SSO users and groups section so that we can give our accounts vsphere admin access
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/5c5ba9ad-af2c-4839-8dd3-1c38df94b8f6)
+ 
+* This is done by going to the admin group and the where it says add members adding the vcenter-admin group that we made in our AD
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/aa803e9e-4a4b-4ded-a930-4431becd6644)
+
+* You should now be able to login to vsphere using "max-adm@max.local" (obviously this is different depending on the name of the user you set)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/f88830ad-2650-4758-8634-d130f2935026)
+
+
 
 ## 4.2
 
@@ -117,6 +132,7 @@ Write-Host $PSVersionTable
 * This is the script I made to create the clones, this can be found in the code section of this github
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d5d67e62-4c41-4fc2-ba27-046547e403df)
+
 
 ## 4.3
 
