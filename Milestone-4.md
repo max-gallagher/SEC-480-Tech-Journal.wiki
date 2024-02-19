@@ -1,3 +1,55 @@
+## 4.1
+
+### Set up AD Certificate Authority via Powershell 
+
+
+* Install the AD-Certificate and ADCS-Cert-Authority features
+
+```
+Get-WindowsFeature -Name AD-Certificate
+Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
+```
+
+* Create your certificate using the line below
+```
+Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CACommonName max.local -Credential Get-Credential -CryptoProviderName "ECDSA_P256#Microsoft Software Key Storage Provider" -KeyLength 256 -HashAlgorithmName SHA256 -ValidityPeriod Years -ValidityPeriodUnits 3
+```
+
+* You should now be able to access ADCS through dc1
+
+* You can verify that it is working by running `netstat -ano | findstr 636`
+
+### Domain Join Vsphere
+
+* Login to vsphere using the vsphere Administrator account
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3283249a-99f7-4122-8c23-1e8a458667a8)
+
+* Click on the drop down menu in the top left and go to the Administration tab
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/90da00b5-c38a-4477-8512-bdda81f695aa)
+
+* Go to single sign on configuration and then click on active directory domain
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/ae30537d-d044-4b5b-b12f-ab5893217ca2)
+
+* Click join AD and fill in your domain name and your personal admin account information then reboot vSphere by going to your vCenter Server Management tab and clicking on actions then reboot
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/0344b43b-8cca-40c7-b9f1-b0f151114416)
+
+* On dc1 create a new OU named accounts and create a vcenterldap service account within that OU
+
+* Also create a new group named vcenter-admin within that OU and add both your personal admin account and the new service account to it
+
+* Now lets send our cert over to our xubuntu machine through openssl using this line of code `openssl s_client -connect dc1.max.local:636 -showcerts`
+
+* Now it is time to finish setting up our SSO users, so go back into vsphere sso configuration and now click on Identity Sources
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/7cb1748e-cb87-470f-85ec-5a0dc54da1c8)
+
+* Click add and then fill it out as shown below adding your certificate in the certificates section
+
+
 ## 4.2
 
 ### Code to install Powercli and Ansible
