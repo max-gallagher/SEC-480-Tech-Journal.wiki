@@ -28,3 +28,11 @@ Request a license from the VMware IT Academy Software Licensing Brightspace Site
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/909b39e8-da03-4a85-86d5-12487e1675c9)
 
+## Create a Powershell Module
+
+* Create necessary directories
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/a5aae7fd-19a3-4a2c-90cc-6ff3968f94ec)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/1acdadaf-0766-4269-aff3-3f1ac31075fd)
+
