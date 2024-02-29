@@ -15,6 +15,8 @@ Request a license from the VMware IT Academy Software Licensing Brightspace Site
 * In the case of this class we want vSphere 8.x Enterprise Plus
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/5516ecd4-081a-403c-bcc1-3df014bc3c80)
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/8aea9868-4e85-4c05-92ab-4121caf6bad9)
+
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/65572c60-1b77-4f77-a1e7-b8e7df2dd8de)
 
