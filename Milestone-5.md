@@ -16,6 +16,15 @@ Request a license from the VMware IT Academy Software Licensing Brightspace Site
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/5516ecd4-081a-403c-bcc1-3df014bc3c80)
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/65572c60-1b77-4f77-a1e7-b8e7df2dd8de)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/531f2b1e-fc38-49d0-9839-f03eaca8b699)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/2a2b78d9-6cc1-46f6-9c8d-6f1840ee4600)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/a3696ae5-bb44-4470-a045-47ec6162a94d)
+
+
 ## Installing VSCode
 
 * Install the VSCode package from code.visualstudio.com
