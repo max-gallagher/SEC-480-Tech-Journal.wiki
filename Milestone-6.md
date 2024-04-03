@@ -21,11 +21,16 @@ Deliverable 4: Video
 
 https://drive.google.com/file/d/1JCQF5_A_96NQHL07GQSCpVNnuXL-pjDc/view
 
-6.3:
+### 6.3:
+
+Deliverable 5: First ansible ping
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/464a4c6f-898c-401e-b9ab-968975846c33)
 
 
+### 6.4:
 
-6.4:
+
 
 6.5:
 
