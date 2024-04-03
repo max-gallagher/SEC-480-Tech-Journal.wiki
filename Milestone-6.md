@@ -1,20 +1,24 @@
 ## Deliverables
 
-6.1: 
+### 6.1: 
 Deliverable 1: Video
+
 https://drive.google.com/file/d/1d1Wdnl0YmB2bf_LFZJTaKW-_HdUYoA39/view
 
-6.2:
+### 6.2:
 
 Deliverable 2:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/8271bdb6-260b-4cee-a8b6-ac8d9054e32c)
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/0f0753bd-aa74-4bef-9d29-30fedb5edaed)
 
 Deliverable 3:
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/09d747ca-5e31-441d-94d0-f7a49cac7225)
 
 Deliverable 4: Video
+
 https://drive.google.com/file/d/1JCQF5_A_96NQHL07GQSCpVNnuXL-pjDc/view
 
 6.3:
