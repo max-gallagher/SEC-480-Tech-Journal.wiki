@@ -30,9 +30,9 @@ Deliverable 5: First ansible ping
 
 ### 6.4:
 
+Deliverable 6: Ansible Video
 
-
-6.5:
+https://drive.google.com/file/d/1Gm5cq1AP3i_NQ_-umMZ5Qtjf6Ne7fa64/view
 
 ## New-Network Function
 
