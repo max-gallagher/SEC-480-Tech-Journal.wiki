@@ -275,26 +275,5 @@ Deliverable 6: Ansible Video
 
 https://drive.google.com/file/d/1Gm5cq1AP3i_NQ_-umMZ5Qtjf6Ne7fa64/view
 
-## New-Network Function
-
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/0ea410b6-227e-438a-a007-a12fa9233321)
-
-
-## Get-IP Function
-
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/25ad404b-bd59-40b1-8575-a5772888b8f5)
-
-
-## Cloning Vyos Base image:
-
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/ca39711e-51d8-4257-b5db-3270873752cf)
-
-## PowerVM Function
-
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/6b467f19-b0ef-4578-a83e-db256f1703df)
-
-## Set-Network Function
-
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/09531c77-571f-4170-be0a-626373e8cdbb)
 
 
