@@ -116,6 +116,12 @@ https://rockylinux.org/download/
 
 # 7.3 Post Provisioning Rocky-1-3 with Ansible
 
+* Linux Yaml:
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b7af672e-5beb-4b39-89f7-a75fcb6a8e4c)
+
+* Rocky Playbook
+
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/45001f86-e33b-4520-9bbc-1691cd973613)
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73ed34d2-c024-42bf-b132-fa755df6ba76)
