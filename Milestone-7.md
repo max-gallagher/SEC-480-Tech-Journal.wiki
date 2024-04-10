@@ -233,3 +233,11 @@ linux:
 
 * Now it is time to get back to ansible, in the lab we are told the easiest way to do this is through netplan configuration
 
+* Update linux.yaml to contain an ubuntu profile
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/21031429-609f-4efc-93e6-ade38674d633)
+
+* Create a new file named ubuntu-playbook.yml, we are going to be using our rocky playbook as a base for this and make ubuntu specific changes
+
+
+
