@@ -116,4 +116,15 @@ https://rockylinux.org/download/
 
 # 7.3 Post Provisioning Rocky-1-3 with Ansible
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/45001f86-e33b-4520-9bbc-1691cd973613)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73ed34d2-c024-42bf-b132-fa755df6ba76)
+
+## Ubuntu Ansible
+
+* Create 2 Ubuntu clones like so:
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/43e16b6a-b635-47d8-8b68-3fac4f8e6ba6)
+
+
 
