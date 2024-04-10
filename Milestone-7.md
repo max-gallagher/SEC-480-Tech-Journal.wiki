@@ -1,3 +1,5 @@
+# 7.1 Rocky Setup
+
 https://rockylinux.org/download/
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b2db6364-1221-4fb1-a13d-4b2a5f48b472)
@@ -48,3 +50,25 @@ https://rockylinux.org/download/
 
  yum clean all
 ```
+
+#7.2 DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw
+
+* Open 480-fw (pfsense) web gui at 192.168.7.48 in the case of this lab
+
+* Go to System then routing 
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3418f1f7-cf15-4223-9f25-701f1142ff65)
+
+* Now you should be on the gateways tab and click add, then set the configs shown below
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/03b8cd8d-4203-4cf1-95ee-82857cf642b9)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/5576e93e-5fbd-42ed-abea-4badd176d050)
+
+* Now go to static routes and click add then use the configs below
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/6acc30cc-0820-4a20-a483-1f8539952c2f)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/60ff0df4-3b39-4975-a938-582dbb2c2d93)
+
+
