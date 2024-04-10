@@ -51,7 +51,9 @@ https://rockylinux.org/download/
  yum clean all
 ```
 
-#7.2 DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw
+# 7.2 DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw
+
+## FW Config
 
 * Open 480-fw (pfsense) web gui at 192.168.7.48 in the case of this lab
 
@@ -71,4 +73,27 @@ https://rockylinux.org/download/
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/60ff0df4-3b39-4975-a938-582dbb2c2d93)
 
+## Ansible DHCP
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/122254ec-aa29-429b-8991-9e1cd1f98bd8)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/236bb2fe-f746-4191-bf8e-dff433c312b5)
+
+* Run playbook
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d3e3a963-1f39-4b4e-a7ed-b203a38cc41e)
+
+* Check to make sure it worked
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/61a94454-5a7f-444a-8308-6d7e8e0eb830)
+
+
+## Cloning Rocky/DHCP
+
+* Clone 3 Rocky VMs like so and then name them Rocky1,2,3
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/8b625c0b-4778-40a3-82c1-2709c580a4f6)
+
+* Set them to the Blue1-LAN network then check IPs to make sure dhcp is working 
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/98e5f0a2-1c92-4249-9a3b-8cb459fce9c6)
