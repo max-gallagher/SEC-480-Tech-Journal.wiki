@@ -118,9 +118,100 @@ https://rockylinux.org/download/
 
 * Linux Yaml:
 
-![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b7af672e-5beb-4b39-89f7-a75fcb6a8e4c)
+```
+linux:
+  hosts:
+  children:
+    rocky:
+      hosts:
+        10.0.5.75: 
+          hostname: rocky-1
+          lan_ip: 10.0.5.10 
+        10.0.5.76:
+          hostname: rocky-2
+          lan_ip: 10.0.5.11
+        10.0.5.77:
+          hostname: rocky-3
+          lan_ip: 10.0.5.12
+      vars:
+        device: "{{ ansible_default_ipv4.interface }}"
 
-* Rocky Playbook
+
+  vars:
+    public_key: "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDEQnBb6S04hvX/p95itQPKncSXX7LSITpaz0bhY4n8N086Nwpft4pjxhOqb2RbTTYoqfpX7abT9kvobe+9ruC8K/AdctwFcgGoe1xy0cI4z57O9/ogauZxGfIssKKr7lF+XLwP6JaYDkB21BGXK1KKfaS2JMuNXwHvaxK2qcdhn7d2FECncck2AQWYCpnoFl/J3QRuYeKZePPlDa0tDUoAmNQX1ekhp1Kn5mgaodhcxZKFIC7aX0U8842GikbKXNHxrlqkEVggIM31/wWF/4fF2/LX3OlrxzsH4FrmZW0l6dR1KVKtNuZbHquQncrQWarr3cM0H/qpfTRzca3qdIHq8ZaMUwFM6dbb+Svs1N6TbczD5A3/qrHLxX8rSJp51PSs6NqWQuFq9zZzjNxac/Pxth/jbWeJP3qVrFckbqZhtC0X39YkYzgHLMre+PlBF9kL/3eLcV8tpzX+z+ZMaofNp8xb1kXG69LPBNsFAtx49MNWs4O7hDRCqpJhzZ6qmos= max@xubuntu-wan"
+    ansible_user: root
+    prefix: 24
+    gateway: 10.0.5.2
+    name_server: 10.0.5.5
+    domain: blue1.local
+```
+
+* Rocky Playbook:
+```
+#this playbook performs post provisioning configuration of rocky
+#ansible-playbook -i linux.yaml --ask-pass ./rocky-playbook.yml
+- name: rocky config
+  hosts: rocky
+  tasks:
+  - name: create the .ssh directory if it is not there
+    file:
+      path: "/home/{{ ansible_user }}/.ssh"
+      state: directory
+      mode: 0700
+  - name: create authorized_kes file
+    file:
+      path: "/home/{{ ansible_user }}/.ssh/authorized_keys"
+      state: touch
+      mode: 0644
+  - name: copy over key block and append to authorized_keys
+    blockinfile:
+      dest: "/home/{{ ansible_user }}/.ssh/authorized_keys"
+      block: "{{ public_key }}"
+  
+  - name: create sudoers dropin file for 480
+    file:
+      path: /etc/sudoers.d/480
+      state: touch
+      mode: 0400
+    become: yes
+  
+  - name: create a drop in entry in /etc/sudoers.d/480
+    blockinfile:
+      dest: /etc/sudoers.d/480
+      block: "{{ ansible_user }}  ALL=(ALL) NOPASSWD: ALL"
+    become: yes
+  
+  - name: set hostname
+    hostname:
+      name: "{{ hostname }}"
+    become: yes
+
+  - name: add host to hosts file
+    lineinfile:
+      path: /etc/hosts
+      line: "127.0.1.1  {{ hostname }}"
+    become: yes
+
+  - name: run nmcli
+#nmcli connection modify ens192 ipv4.address 10.0.5.10/24 ipv4.gateway 10.0.5.2 ipv4.dns '10.0.5.5 10.0.5.2' ipv4.method manual
+    nmcli:
+      conn_name: "{{ device }}"
+      ip4: "{{ lan_ip }}/24"
+      gw4: "{{ gateway }}"
+      state: present
+      type: ethernet
+      dns4:
+        - "{{ name_server }}"
+        - "{{ gateway }}"
+      method4: manual
+    become: yes
+
+  - name: bounce the box
+    shell: "sleep 5 && shutdown -r"
+    become: yes
+    async: 1
+    poll: 0
+```
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/45001f86-e33b-4520-9bbc-1691cd973613)
 
