@@ -1,6 +1,8 @@
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b2db6364-1221-4fb1-a13d-4b2a5f48b472)
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/1cad4692-b690-45cd-a726-df60eb7c8146)
 
+## Sysprep Script
+
 ```
  yum update -y
  yum install open-vm-tools -y
