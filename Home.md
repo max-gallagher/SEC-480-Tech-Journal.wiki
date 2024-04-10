@@ -14,4 +14,6 @@
 
 [[ Milestone 6 ]]
 
+[[ Milestone 7 ]]
+
 ## Projects:
