@@ -3,6 +3,8 @@
 
 ## Sysprep Script
 
+* Run sysprep script (all of the lines below) then shutdown the VM and take a snapshot
+
 ```
  yum update -y
  yum install open-vm-tools -y
