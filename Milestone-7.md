@@ -227,5 +227,9 @@ linux:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/43e16b6a-b635-47d8-8b68-3fac4f8e6ba6)
 
+* Set them to Blue network and then check their ips
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/85d536f3-7e77-41e5-a3f5-c74d4d9c56ea)
+
+* Now it is time to get back to ansible, in the lab we are told the easiest way to do this is through netplan configuration
 
