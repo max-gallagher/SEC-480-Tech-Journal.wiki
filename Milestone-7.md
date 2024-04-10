@@ -113,3 +113,7 @@ https://rockylinux.org/download/
 * Set them to the Blue1-LAN network then check IPs to make sure dhcp is working 
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/98e5f0a2-1c92-4249-9a3b-8cb459fce9c6)
+
+# 7.3 Post Provisioning Rocky-1-3 with Ansible
+
+
