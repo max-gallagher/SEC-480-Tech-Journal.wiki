@@ -220,6 +220,11 @@ linux:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/73ed34d2-c024-42bf-b132-fa755df6ba76)
 
+* Run with the line below:
+```
+ansible-playbook -i linux.yaml --ask-pass ./rocky-playbook.yml
+```
+
 ## Ubuntu Ansible
 
 ### Cloning Ubuntu
@@ -315,3 +320,7 @@ network:
   renderer: networkd
 ```
 
+* Use the line below to run the playbook **MAKE SURE TO USE -K THIS IS NEEDED** 
+```
+ansible-playbook -i linux.yaml --ask-pass ./ubuntu-playbook.yml -K
+```
