@@ -6,9 +6,9 @@
 
 ### Part 2
 
-* Demo 2 7.3: 
+* Demo 2 7.3 (Rocky Playbook): https://drive.google.com/file/d/1GaHchw7AWxHode1cEAt2gv9QpycGnfns/view
 
-* Demo 3 7.4: https://drive.google.com/file/d/1O9PIRh61Y0b5WHYwZO7daaN5VAHLHYqX/view
+* Demo 3 7.4 (Ubuntu Playbook) : https://drive.google.com/file/d/1O9PIRh61Y0b5WHYwZO7daaN5VAHLHYqX/view
 
 # 7.1 Rocky Setup
 
