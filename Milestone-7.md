@@ -223,6 +223,8 @@ linux:
 
 ## Ubuntu Ansible
 
+### Cloning Ubuntu
+
 * Create 2 Ubuntu clones like so:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/43e16b6a-b635-47d8-8b68-3fac4f8e6ba6)
@@ -231,13 +233,86 @@ linux:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/85d536f3-7e77-41e5-a3f5-c74d4d9c56ea)
 
+### Ubuntu Playbook/Inventory
+
 * Now it is time to get back to ansible, in the lab we are told the easiest way to do this is through netplan configuration
 
 * Update linux.yaml to contain an ubuntu profile
+
+'''
+linux:
+  hosts:
+  children:
+    rocky:
+      hosts:
+        10.0.5.75: 
+          hostname: rocky-1
+          lan_ip: 10.0.5.10 
+        10.0.5.76:
+          hostname: rocky-2
+          lan_ip: 10.0.5.11
+        10.0.5.77:
+          hostname: rocky-3
+          lan_ip: 10.0.5.12
+      vars:
+        device: "{{ ansible_default_ipv4.interface }}"
+    ubuntu:
+      hosts:
+        10.0.5.78:
+          hostname: ubuntu-1
+          lan_ip: 10.0.5.30
+        10.0.5.79:
+          hostname: ubuntu-2
+          lan_ip: 10.0.5.31
+
+  vars:
+    public_key: "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDEQnBb6S04hvX/p95itQPKncSXX7LSITpaz0bhY4n8N086Nwpft4pjxhOqb2RbTTYoqfpX7abT9kvobe+9ruC8K/AdctwFcgGoe1xy0cI4z57O9/ogauZxGfIssKKr7lF+XLwP6JaYDkB21BGXK1KKfaS2JMuNXwHvaxK2qcdhn7d2FECncck2AQWYCpnoFl/J3QRuYeKZePPlDa0tDUoAmNQX1ekhp1Kn5mgaodhcxZKFIC7aX0U8842GikbKXNHxrlqkEVggIM31/wWF/4fF2/LX3OlrxzsH4FrmZW0l6dR1KVKtNuZbHquQncrQWarr3cM0H/qpfTRzca3qdIHq8ZaMUwFM6dbb+Svs1N6TbczD5A3/qrHLxX8rSJp51PSs6NqWQuFq9zZzjNxac/Pxth/jbWeJP3qVrFckbqZhtC0X39YkYzgHLMre+PlBF9kL/3eLcV8tpzX+z+ZMaofNp8xb1kXG69LPBNsFAtx49MNWs4O7hDRCqpJhzZ6qmos= max@xubuntu-wan"
+    ansible_user: root
+    prefix: 24
+    gateway: 10.0.5.2
+    name_server: 10.0.5.5
+    domain: blue1.local
+```
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/21031429-609f-4efc-93e6-ade38674d633)
 
 * Create a new file named ubuntu-playbook.yml, we are going to be using our rocky playbook as a base for this and make ubuntu specific changes
 
+* In this case the ubuntu specific changes are sending over a netplan file that we are going to make then applying it.
 
+```
+  - name: Netplan
+    template:
+      src: /home/max/480/ansible/Rocky/00-installer-config.yaml.j2
+      dest: /etc/netplan/01-netcfg.yaml
+      mode: "0644"
+      owner: root
+      group: root
+    become: yes
+
+  - name: Apply Netplan
+    shell: "sudo netplan apply | reboot"
+    become: yes
+    async: 1
+    poll: 0
+```
+
+* Time to create the netplan file:
+
+```
+network:
+  ethernets:
+    ens34:
+      addresses:
+        - {{ lan_ip }}/24
+      nameservers:
+        addresses:
+        - {{ name_server }}
+        - {{ gateway }}
+      routes:
+        - to: default
+          via: {{ gateway }}
+  version: 2
+  renderer: networkd
+```
 
