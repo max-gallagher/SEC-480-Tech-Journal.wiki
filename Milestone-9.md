@@ -19,5 +19,40 @@ Goals:
 
 ### Create function to set static ip of a windows box
 
+```powershell
+# Define the Set-WindowsIP function
+function Set-WindowsIP {
+    param (
+        [Parameter(Mandatory=$true)]
+        [string]$VM,
+
+        [Parameter(Mandatory=$true)]
+        [string]$GuestUser,
+
+        [Parameter(Mandatory=$true)]
+        [SecureString]$GuestPassword,
+
+        [Parameter(Mandatory=$true)]
+        [string]$ScriptType,
+
+        [Parameter(Mandatory=$true)]
+        [string]$IPAddress,
+
+        [Parameter(Mandatory=$true)]
+        [string]$SubnetMask,
+
+        [Parameter(Mandatory=$true)]
+        [string]$Gateway,
+
+        [Parameter(Mandatory=$true)]
+        [string]$NameServer
+    )
+    
+    # netsh command
+    $NetshCommand = "netsh interface ip set address name='Ethernet0' static $IPAddress $SubnetMask $Gateway"
+
+    # Execute the script using Invoke-VMScript
+    Invoke-VMScript -VM $VM -ScriptText $NetshCommand -GuestUser $GuestUser -GuestPassword $GuestPassword 
+}
 ```
 
