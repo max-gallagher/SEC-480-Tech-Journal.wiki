@@ -74,5 +74,14 @@ Create an Ansible Playbook to do the following on dc-blue1 to do the following
 
 - Create OU structure in AD
 
+### Playbook
 
+```
 
+```
+
+### Inventory File
+
+```
+
+```
