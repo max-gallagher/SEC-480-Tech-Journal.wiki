@@ -16,4 +16,6 @@ Set-up:
 
 * Install OpenSSH server and disable IPv6
 
-``` sudo dnf install -y openssh-server ```
+``` 
+sudo dnf install -y openssh-server 
+```
