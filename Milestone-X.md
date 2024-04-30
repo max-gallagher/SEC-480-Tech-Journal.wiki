@@ -1,5 +1,10 @@
 # Milestone X - FOG
 
+## Deliverables
+Deliverable 1. Navigate to fog.yourname.local and show the fog dashboard with green circles indicating that fog and its storage services are up and running (see video 5.1).
+
+Deliverable 2. Show evidence of your xubuntu capture within fog's image management screen similar to this
+
 
 ## Set-up:
 
@@ -75,3 +80,39 @@ nano /etc/fstab # Make the changes shown below on the last line
 
 ```
 mount -a
+```
+
+* install git and then clone the fog project
+```
+git clone https://github.com/FOGProject/fogproject.git
+```
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/7e9f4aa9-1fba-4e9a-9b85-149eb94cda3a)
+
+* from the fogproject/bin directory run installfog.sh
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/5e4556c6-56b5-4fd8-98b9-b0fbe974f8c0)
+
+* Now go forward with the installation
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3379d52a-f60c-4fbd-993e-45d599cea713)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/92c3260b-f255-41d9-9ce7-5d9e53699b41)
+
+* Open in browser to finish installation at https://10.0.17.106/fog/managment
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/abe2eb4b-94b1-46d7-8333-98fb16ba6b50)
+
+* Now go back to the Fog box and click enter to continue
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/67a08c4d-a8d6-4ff0-8207-36f699fb5150)
+
+* Login to the web gui and change password
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b2416e88-63c1-4c68-ac3b-8297341892ed)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/caac4439-d613-4e4c-8e29-125fbba2a4d7)
+
+## 5.2 Image Capture Tasks
+
+
