@@ -14,4 +14,6 @@ Set-up:
 
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/de635e5b-04a0-4715-9591-35a761666035)
 
-* 
+* Install OpenSSH server and disable IPv6
+
+``` sudo dnf install -y openssh-server ```
