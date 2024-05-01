@@ -3,8 +3,26 @@
 ## Deliverables
 Deliverable 1. Navigate to fog.yourname.local and show the fog dashboard with green circles indicating that fog and its storage services are up and running (see video 5.1).
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/382f6a1d-2286-4cbe-90b4-e54165dccea2)
+
+https://drive.google.com/file/d/1CGQVac-R2j6bRmwzmbYr8qz812YMqIWW/view
+
 Deliverable 2. Show evidence of your xubuntu capture within fog's image management screen similar to this
 
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/66be0cf1-549d-4134-8069-c024e02461da)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/fde237fb-efcb-464f-8b66-c1200e1c6292)
+
+Deliverable 3.  Show evidence of your xubuntu deploy by either capturing a video or screenshot of the Partclone deployment process similar to the one in Video 5.2
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3b2f23a7-8961-4b5b-9385-604598cd8dd4)
+
+
+Deliverable 4.  Pick any OS, Xubuntu is fine, and go through the base vm creation, fog capture and deploy process.  For Windows 10, you will need to sysprep an image just as you did for server 2019.  This is something we will need to do for future milestones anyway.
+
+
+
+Deliverable 5.  At the end of your video demonstration, capture a structured walk through of all the wiki content you generated in support of this milestone (this is instead of a link)
 
 ## Set-up:
 
@@ -114,5 +132,72 @@ git clone https://github.com/FOGProject/fogproject.git
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/caac4439-d613-4e4c-8e29-125fbba2a4d7)
 
 ## 5.2 Image Capture Tasks
+
+* Apply DHCP scope options 66 and 67
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/fa3645f7-15ca-4e30-9396-109177c404f4)
+
+* Create a xubuntu linked clone for capture
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/ecf3cfd1-1b5a-485c-b933-2f948b16a6c5)
+
+* Create a new image in fog
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/27e5ef06-f1e9-42b7-9d0f-89dc49686e9f)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/7f390dbb-6329-4bed-9b17-228481f54c35)
+
+* Register as a capture target
+  * Power on target vm
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/cc1106bc-e585-4235-83b9-fcff7b5f32a3)
+
+* Save and begin boot
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/051ab5ba-21c9-47ec-8a02-047936324de7)
+
+* Wait until it looks like it is starting back up then shutdown
+
+* Check fog hosts and it should be there
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/146ee73c-966a-4b9d-afef-d6b6808cd613)
+
+* click yellow arrow under tasks to create a capture task
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/18474ad0-45c0-4f3d-a95c-3d928cab715b)
+
+* go to tasks, click list all hosts and click yellow button again
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d8ef6f73-6321-439b-bc21-ae770159cbfb)
+
+* turn on xubuntu capture and boot to bios again
+
+* It will start cloning to FOG
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/4cd1dc6c-08d0-489e-8d9b-dfdc885449af)
+
+* Power off capture target
+
+* Check images in Fog to check if the image was properly captured
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/63646097-e952-46a7-b677-4d59eb75287f)
+
+## Deploy image
+
+* Create a new vm named xubuntu-deploy
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/2d05251e-c7f0-4169-a428-0aaaf1972f4c)
+
+* Power VM and boot to network
+
+* Scroll to deploy image
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/6826512c-9bb7-452c-a8f7-071b95c4cba0)
+
+* login
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/d703dc59-8db9-4c24-8586-b2c9e8339378)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/11d949b8-e003-4cd5-8d8f-1414714d9730)
+
+* Then the part clone should begin
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/f51c99ab-9288-4d95-b8da-6e93098b06fd)
+
+![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/b9a621aa-732d-4bfb-bcd6-81d5a6941262)
 
 
