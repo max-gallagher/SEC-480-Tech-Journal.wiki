@@ -18,11 +18,10 @@ Deliverable 3.  Show evidence of your xubuntu deploy by either capturing a video
 ![image](https://github.com/max-gallagher/SEC-480-Tech-Journal/assets/70865313/3b2f23a7-8961-4b5b-9385-604598cd8dd4)
 
 
-Deliverable 4.  Pick any OS, Xubuntu is fine, and go through the base vm creation, fog capture and deploy process.  For Windows 10, you will need to sysprep an image just as you did for server 2019.  This is something we will need to do for future milestones anyway.
+Deliverable 4 + 5.  Demo + Documentation overview
 
 
 
-Deliverable 5.  At the end of your video demonstration, capture a structured walk through of all the wiki content you generated in support of this milestone (this is instead of a link)
 
 ## Set-up:
 
